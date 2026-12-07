@@ -1,0 +1,56 @@
+# 50 DTU test samples used for the out-of-distribution comparison.
+# Columns: scan, 0-based reference view.
+# The view index is the depth map Depths/<scan>_train/depth_map_XXXX.pfm
+# and the id in Cameras/pair.txt. The rectified image is
+# Rectified/<scan>_train/rect_<view+1>_3_r5000.png. Light is 3.
+# scan120 is in lists/dtu_emvs/test.txt and was not drawn.
+scan18 5
+scan18 25
+scan18 28
+scan18 29
+scan18 31
+scan18 39
+scan50 2
+scan50 6
+scan50 29
+scan50 38
+scan67 32
+scan67 44
+scan67 46
+scan82 8
+scan82 18
+scan82 22
+scan82 24
+scan82 31
+scan82 32
+scan83 9
+scan83 20
+scan83 24
+scan83 27
+scan83 30
+scan83 36
+scan83 44
+scan83 45
+scan83 46
+scan86 1
+scan86 5
+scan86 29
+scan102 18
+scan106 19
+scan106 20
+scan106 28
+scan111 23
+scan111 29
+scan111 32
+scan117 0
+scan117 18
+scan117 20
+scan117 28
+scan117 37
+scan117 38
+scan117 42
+scan123 7
+scan123 10
+scan123 26
+scan123 31
+scan123 41

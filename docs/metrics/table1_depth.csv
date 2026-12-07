@@ -1,0 +1,3 @@
+checkpoint,num_views,num_depth,interval_scale,evidential_method,light_idx,both,image_scale,max_h,max_w,inverse_depth,test_list,samples,mae_mm,pct_over_2mm,pct_over_4mm,pct_over_8mm,pct_over_16mm,pct_over_32mm,mean_time_per_sample_s
+best_model_64.ckpt,7,64,3.18,der,3,False,0.25,512,640,False,lists/dtu_emvs/test.txt,588,5.464207060178932,22.814870750544223,11.686281635280267,6.716776308152178,4.366816054169583,3.0795134876107917,0.2976053572025429
+best_model_128.ckpt,7,128,1.59,der,3,False,0.25,512,640,False,lists/dtu_emvs/test.txt,588,5.160732787583961,19.18423720857217,9.82137384339787,5.8259267916508515,4.029949185664949,2.9346443448401036,0.5578995051027156

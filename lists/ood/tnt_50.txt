@@ -1,0 +1,56 @@
+# 50 Tanks and Temples reference frames used for the out-of-distribution comparison.
+# Columns: scene, frame id.
+# The frame id is images/<id:08d>.jpg and cams/<id:08d>_cam.txt,
+# and it is a reference view in that scene's pair.txt.
+# These scenes are lists/tnt/lighthouse_train_m60.txt.
+# Panther was not part of this draw.
+Lighthouse 11
+Lighthouse 48
+Lighthouse 65
+Lighthouse 93
+Lighthouse 112
+Lighthouse 141
+Lighthouse 142
+Lighthouse 146
+Lighthouse 156
+Lighthouse 163
+Lighthouse 217
+Lighthouse 224
+Lighthouse 252
+Lighthouse 257
+Lighthouse 269
+Lighthouse 271
+M60 0
+M60 32
+M60 48
+M60 61
+M60 86
+M60 125
+M60 128
+M60 152
+M60 154
+M60 163
+M60 201
+M60 271
+M60 287
+M60 295
+M60 309
+Train 13
+Train 61
+Train 81
+Train 85
+Train 96
+Train 99
+Train 123
+Train 129
+Train 160
+Train 170
+Train 196
+Train 202
+Train 212
+Train 232
+Train 242
+Train 257
+Train 265
+Train 288
+Train 289
